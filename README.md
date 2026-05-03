@@ -1,16 +1,18 @@
-## Hi there 👋
+# 👋 Hi, I'm Pale Lave
 
-<!--
-**palelave/palelave** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛡️ I specialize in identifying and analyzing scammers using my own custom-built software.  
+My work focuses on detecting fraudulent schemes, testing suspicious services, and exposing scam tactics.
 
-Here are some ideas to get you started:
+## 🔍 What I Do
+- Investigate potential scams and fraudulent platforms  
+- Use proprietary tools to analyze suspicious behavior  
+- Document and report scam patterns  
+- Help raise awareness about online threats  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚙️ Tools & Approach
+I use my own program to simulate interactions, collect data, and identify red flags in various systems. This allows me to better understand how scammers operate and improve detection methods.
+
+## 📌 Goals
+- Make the internet safer  
+- Continuously improve scam detection techniques  
+- Share knowledge and findings with the community  
